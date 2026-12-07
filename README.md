@@ -1,8 +1,5 @@
 # LeetCode 75
 
-One LeetCode submission per language per problem. The judge supplies its standard node types and APIs.
-
-[Official study plan](https://leetcode.com/studyplan/leetcode-75/)
 
 ## Problems
 
@@ -82,6 +79,3 @@ One LeetCode submission per language per problem. The judge supplies its standar
 - [739. Daily Temperatures](0739-daily-temperatures/)
 - [901. Online Stock Span](0901-online-stock-span/)
 
-## Attribution
-
-Solutions selected and adapted from [Doocs LeetCode](https://github.com/doocs/leetcode) by the Doocs contributors. Changes include algorithm selection, standalone imports, and replacement implementations. Distributed under [CC BY-SA 4.0](LICENSE).
